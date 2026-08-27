@@ -343,7 +343,7 @@ function FinalBox() {
             <span>Proven Design Impact</span>
           </div>
           <h3 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight">
-            Ready to Elevate Your Brand's Visual Identity?
+            Ready to Elevate Your Brand&apos;s Visual Identity?
           </h3>
           <p className="text-sm sm:text-lg text-gray-300 leading-relaxed">
             7+ years of experience crafting high-converting graphics and multi-brand identities.

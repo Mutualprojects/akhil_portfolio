@@ -89,7 +89,7 @@ export default function Footer() {
               </div>
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-              Crafting visually stunning, high-converting digital and print assets that elevate brand identities globally. Let's create something extraordinary together.
+              Crafting visually stunning, high-converting digital and print assets that elevate brand identities globally. Let&apos;s create something extraordinary together.
             </p>
           </div>
 
