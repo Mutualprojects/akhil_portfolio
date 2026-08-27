@@ -72,7 +72,7 @@ export default function AboutSection() {
 
               <p className="text-lg sm:text-xl text-gray-800 font-semibold leading-relaxed">
                 <strong className="text-[#8B5CF6] font-black text-xl sm:text-2xl block mb-2">Creative and results-driven Graphic Designer</strong>
-                with 6+ years of experience producing impactful visual content for social media, print, and digital platforms.
+                with 5+ years of experience producing impactful visual content for social media, print, and digital platforms.
               </p>
 
               <div className="w-16 h-1 bg-gradient-to-r from-gray-200 to-transparent my-6 rounded-full" />
@@ -84,7 +84,7 @@ export default function AboutSection() {
               {/* Experience Stats */}
               <div className="grid grid-cols-2 gap-6 mt-8 pt-8 border-t border-gray-100">
                 <div className="flex items-center space-x-3">
-                  <p className="text-4xl font-black text-[#8B5CF6]">6+</p>
+                  <p className="text-4xl font-black text-[#8B5CF6]">5+</p>
                   <p className="text-[10px] sm:text-xs uppercase font-bold text-gray-400">Years of<br />Experience</p>
                 </div>
                 <div className="flex items-center space-x-3">

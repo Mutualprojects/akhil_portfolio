@@ -346,7 +346,7 @@ function FinalBox() {
             Ready to Elevate Your Brand&apos;s Visual Identity?
           </h3>
           <p className="text-sm sm:text-lg text-gray-300 leading-relaxed">
-            7+ years of experience crafting high-converting graphics and multi-brand identities.
+            5+ years of experience crafting high-converting graphics and multi-brand identities.
           </p>
         </div>
 
@@ -367,12 +367,12 @@ function FinalBox() {
 
         <div className="mt-8 pt-8 border-t border-white/10 w-full flex justify-between gap-4 text-center">
           <div>
-            <p className="text-2xl sm:text-4xl font-black text-[#C2F84F]">7+</p>
+            <p className="text-2xl sm:text-4xl font-black text-[#C2F84F]">5+</p>
             <p className="text-[10px] sm:text-xs uppercase text-gray-400 font-bold mt-1">Years<br />Experience</p>
           </div>
           <div>
-            <p className="text-2xl sm:text-4xl font-black text-[#FF5376]">1k+</p>
-            <p className="text-[10px] sm:text-xs uppercase text-gray-400 font-bold mt-1">Design<br />Creatives</p>
+            <p className="text-2xl sm:text-4xl font-black text-[#FF5376]">6k+</p>
+            <p className="text-[10px] sm:text-xs uppercase text-gray-400 font-bold mt-1">Designs</p>
           </div>
           <div>
             <p className="text-2xl sm:text-4xl font-black text-amber-300">100%</p>
