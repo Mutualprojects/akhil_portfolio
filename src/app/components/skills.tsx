@@ -29,7 +29,7 @@ export default function SkillsSection() {
           className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#2D2338] tracking-tight leading-tight max-w-4xl mx-auto"
         >
           Graphic Design & <br />
-          <span className="text-[#8B5CF6] italic font-serif">Digital Marketing</span>
+          <span className="text-[#8B5CF6] italic font-serif">Visual Identity</span>
         </motion.h2>
       </div>
 
@@ -68,7 +68,7 @@ export default function SkillsSection() {
 
         </OrbitingCircles>
 
-        {/* Outer Circle: Digital Marketing Skills */}
+        {/* Outer Circle: Marketing & SEO Skills */}
         <OrbitingCircles className="h-[60px] w-[60px] border-none bg-transparent" radius={220} duration={35} reverse>
           {/* SEO | SMM */}
           <div className="flex flex-col items-center justify-center p-3 w-max bg-white rounded-2xl shadow-xl border border-gray-100">
