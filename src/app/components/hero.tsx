@@ -88,9 +88,7 @@ export default function Hero() {
 
                     {/* Engaging Subheadline with Slanted Graphic & Bounding Box */}
                     <div className="flex flex-wrap items-baseline gap-3 sm:gap-4 mt-2 relative">
-                        <span className="text-2xl sm:text-4xl font-bold text-[#2D2338]">
-                            NEED A
-                        </span>
+
                         <span className="text-3xl sm:text-5xl font-black italic text-[#FF5376] transform -skew-x-6 bg-[#FF5376]/10 px-3 py-1 rounded-xl border border-[#FF5376]/20">
                             GRAPHIC
                         </span>
@@ -148,17 +146,7 @@ export default function Hero() {
                             <span className="text-white font-bold text-xs">Photoshop</span>
                         </div>
 
-                        {/* Figma */}
-                        <div className="group flex items-center space-x-2 px-3 py-2 bg-[#2C2C2C] border border-purple-500/30 rounded-lg hover:border-purple-500 hover:scale-105 transition-all cursor-default shadow-md">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M8 24C10.2091 24 12 22.2091 12 20V16H8C5.79086 16 4 17.7909 4 20C4 22.2091 5.79086 24 8 24Z" fill="#0ACF83" />
-                                <path d="M4 12C4 9.79086 5.79086 8 8 8H12V16H8C5.79086 16 4 14.2091 4 12Z" fill="#A259FF" />
-                                <path d="M4 4C4 1.79086 5.79086 0 8 0H12V8H8C5.79086 8 4 6.20914 4 4Z" fill="#F24E1E" />
-                                <path d="M12 0H16C18.2091 0 20 1.79086 20 4C20 6.20914 18.2091 8 16 8H12V0Z" fill="#FF7262" />
-                                <path d="M20 12C20 14.2091 18.2091 16 16 16C13.7909 16 12 14.2091 12 12C12 9.79086 13.7909 8 16 8C18.2091 8 20 9.79086 20 12Z" fill="#1ABCFE" />
-                            </svg>
-                            <span className="text-white font-bold text-xs">Figma</span>
-                        </div>
+
 
                         {/* PNG Transparency Badge */}
                         <div className="flex items-center space-x-2 px-3 py-2 bg-white border border-gray-300 rounded-lg shadow-sm">

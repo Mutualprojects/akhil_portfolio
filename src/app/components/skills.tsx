@@ -55,10 +55,7 @@ export default function SkillsSection() {
           <div className="flex items-center justify-center w-12 h-12 bg-[#2D001B] rounded-xl shadow-lg border border-[#FF3366]/30">
             <span className="text-[#FF3366] font-bold text-lg font-sans">Id</span>
           </div>
-          {/* CorelDraw */}
-          <div className="flex items-center justify-center w-12 h-12 bg-white rounded-xl shadow-lg border border-[#26B14C]/30">
-            <span className="text-[#26B14C] font-bold text-lg font-sans">Cd</span>
-          </div>
+
           {/* After Effects */}
           <div className="flex items-center justify-center w-12 h-12 bg-[#00005B] rounded-xl shadow-lg border border-[#D291FF]/30">
             <span className="text-[#D291FF] font-bold text-lg font-sans">Ae</span>
